@@ -1,3 +1,15 @@
+## 0.4.0
+
+- Moved every `package:flutter/material.dart` import to `package:material_ui/material_ui.dart` and every
+  `package:flutter/cupertino.dart` import to `package:cupertino_ui/cupertino_ui.dart` (fork gudaja). Flutter 3.50
+  deprecated the built-in Material and Cupertino libraries; `material_ui` is a separate copy of their types, so in an
+  app on `material_ui` the old `TextField` built by `CodeField` looked for the old `Material` ancestor and failed with
+  "No Material widget found".
+- Requires Dart `>=3.13.0` and Flutter `>=3.47.0`; new dependencies `material_ui ^1.13.0`, `cupertino_ui ^1.1.8`.
+- Mechanical deprecation fixes with no behaviour change: `Color.alpha/red/green/blue` → `a/r/g/b`,
+  `withOpacity` → `withValues(alpha:)`, `ColorScheme.onBackground` → `onSurface`; the two `FoldableBlock` switches list
+  every enum value (the 3.x language version requires exhaustive switch statements).
+
 ## 0.3.5
 
 - Fixed line numbers not aligning with lines (https://github.com/akvelon/flutter-code-editor/pull/307)

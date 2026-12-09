@@ -1,5 +1,10 @@
 # Flutter Code Editor
 
+> **Fork gudaja: material_ui.** This fork (`gudaja/flutter-code-editor`, branch `material-ui`) is upstream 0.3.5
+> with every `package:flutter/material.dart` / `package:flutter/cupertino.dart` import moved to the standalone
+> `material_ui` / `cupertino_ui` packages, deprecated in Flutter 3.50. Use it from an app built on `material_ui`;
+> editor behaviour is unchanged.
+
 [![Pub Version](https://img.shields.io/pub/v/flutter_code_editor)](https://pub.dev/packages/flutter_code_editor)
 [![CodeFactor](https://img.shields.io/codefactor/grade/github/akvelon/flutter-code-editor?style=flat-square)](https://www.codefactor.io/repository/github/akvelon/flutter-code-editor)
 [![codecov](https://codecov.io/gh/akvelon/flutter-code-editor/branch/main/graph/badge.svg?token=3IL0R2PK2Y)](https://codecov.io/gh/akvelon/flutter-code-editor)

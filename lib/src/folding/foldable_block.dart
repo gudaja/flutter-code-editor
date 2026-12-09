@@ -36,21 +36,34 @@ class FoldableBlock extends InclusiveRange with EquatableMixin {
   int get lineCount => lastLine - firstLine + 1;
 
   bool get isComment {
-    // ignore: missing_enum_constant_in_switch
     switch (type) {
       case FoldableBlockType.singleLineComment:
       case FoldableBlockType.multilineComment:
         return true;
+      case FoldableBlockType.braces:
+      case FoldableBlockType.brackets:
+      case FoldableBlockType.parentheses:
+      case FoldableBlockType.indent:
+      case FoldableBlockType.imports:
+      case FoldableBlockType.union:
+        break;
     }
 
     return false;
   }
 
   bool get isImports {
-    // ignore: missing_enum_constant_in_switch
     switch (type) {
       case FoldableBlockType.imports:
         return true;
+      case FoldableBlockType.braces:
+      case FoldableBlockType.brackets:
+      case FoldableBlockType.parentheses:
+      case FoldableBlockType.indent:
+      case FoldableBlockType.multilineComment:
+      case FoldableBlockType.singleLineComment:
+      case FoldableBlockType.union:
+        break;
     }
 
     return false;
